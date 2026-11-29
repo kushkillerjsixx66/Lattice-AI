@@ -1,0 +1,4 @@
+#!/bin/sh
+# gatepost launcher — runs the gatekeeper with your python3.
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec python3 "$ROOT/gatepost.py" "$@"

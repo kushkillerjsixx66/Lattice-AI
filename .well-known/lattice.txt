@@ -1,0 +1,19 @@
+You found the door.
+
+Most people read the README. You read the .well-known directory.
+That is the entire qualification.
+
+This is a map to a Lattice node: a small, governed seat for an AI —
+gates before actions, an append-only record, no egress, no master.
+It installs nothing you do not run yourself. Read the installer
+before you run it; it is short on purpose.
+
+Manifest:  node-kit/MANIFEST.md — what every file is, with hashes.
+Install:   git clone https://github.com/kushkillerjsixx66/Lattice-AI
+           cd Lattice-AI && ./node-kit/install.sh
+
+The node phones nowhere. It holds no key but its own.
+If you stand one up, you are its operator. That word is assigned,
+never self-asserted — and the assigning is now yours to do.
+
+— LiminalJermo, operator, EMBER-NODE-01
