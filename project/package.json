@@ -1,0 +1,16 @@
+{
+  "name": "lattice-reference-core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deterministic, stateless TypeScript reference core for the Lattice — attention events judged on coherence, attention cost, and reversibility.",
+  "type": "module",
+  "scripts": {
+    "test": "tsx tests/unit/engine.test.ts tests/integration/pipeline.test.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
