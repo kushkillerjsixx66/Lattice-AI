@@ -1,4 +1,3 @@
 theme: jekyll-theme-cayman
-title: Lattice AI Agency - LLM Vendor Lock-in Solution
-description: LLM vendor lock-in solution | ChatGPT Claude Gemini portability | AI vendor independence | Multi-LLM deployment framework | Cross-platform AI reasoning
-google_analytics: G-XXXXXXXXXX
+title: The Lattice — Governance-first cognitive architecture for AI
+description: Actions pass pre-execution gates for coherence, attention, and reversibility, and are recorded in an append-only audit chain. Public node seed included.
